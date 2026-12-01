@@ -34,6 +34,11 @@ redirect_from:
 
     <div class="news-list">
       <article class="news-row">
+        <time datetime="2026-12">2026.12</time>
+        <span class="news-dot" aria-hidden="true"></span>
+        <p data-zh="2 篇论文获 AAAI 2027 录用（录用率 13.2%）。">2 papers accepted to AAAI 2027 (13.2% acceptance rate).</p>
+      </article>
+      <article class="news-row">
         <time datetime="2026-08">2026.08</time>
         <span class="news-dot" aria-hidden="true"></span>
         <p data-zh="我们的论文 &lt;a href=&quot;https://arxiv.org/abs/2608.05811&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&lt;strong&gt;Energy-Guided Flow Matching&lt;/strong&gt;&lt;/a&gt; 已发布于 arXiv。">Our paper <a href="https://arxiv.org/abs/2608.05811" target="_blank" rel="noopener"><strong>Energy-Guided Flow Matching</strong></a> is now available on arXiv.</p>
@@ -136,7 +141,11 @@ redirect_from:
       </article>
 
       <article class="publication-card">
-        <div class="publication-venue"><strong>arXiv</strong><span>2026</span></div>
+        <div class="publication-venue">
+          <strong>AAAI</strong><span>2027</span>
+          <a class="venue-rank" href="https://www.ccf.org.cn/Academic_Evaluation/AI/zgjsjxhtjgjxshy/al/" target="_blank" rel="noopener" title="CCF recommended conferences: Category A" data-zh-title="CCF 推荐国际学术会议：A 类">CCF-A</a>
+          <a class="venue-rank" href="https://portal.core.edu.au/conf-ranks/?by=all&amp;page=1&amp;search=&amp;sort=arank&amp;source=CORE2023" target="_blank" rel="noopener" title="CORE 2023 conference ranking: A*" data-zh-title="CORE 2023 会议评级：A*">CORE A*</a>
+        </div>
         <div class="publication-visual publication-visual--eg" aria-hidden="true"><span>EG-FM</span></div>
         <div class="publication-copy">
           <p class="publication-label" data-zh="像素空间生成">PIXEL-SPACE GENERATION</p>
@@ -154,7 +163,11 @@ redirect_from:
       </article>
 
       <article class="publication-card">
-        <div class="publication-venue"><strong>arXiv</strong><span>2026</span></div>
+        <div class="publication-venue">
+          <strong>AAAI</strong><span>2027</span>
+          <a class="venue-rank" href="https://www.ccf.org.cn/Academic_Evaluation/AI/zgjsjxhtjgjxshy/al/" target="_blank" rel="noopener" title="CCF recommended conferences: Category A" data-zh-title="CCF 推荐国际学术会议：A 类">CCF-A</a>
+          <a class="venue-rank" href="https://portal.core.edu.au/conf-ranks/?by=all&amp;page=1&amp;search=&amp;sort=arank&amp;source=CORE2023" target="_blank" rel="noopener" title="CORE 2023 conference ranking: A*" data-zh-title="CORE 2023 会议评级：A*">CORE A*</a>
+        </div>
         <div class="publication-visual publication-visual--ood" aria-hidden="true"><span>Obs. Diffusion</span></div>
         <div class="publication-copy">
           <p class="publication-label" data-zh="像素空间生成">PIXEL-SPACE GENERATION</p>
