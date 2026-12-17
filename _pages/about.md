@@ -16,9 +16,9 @@ redirect_from:
     <p class="hero-copy" data-zh="我的研究方向包括生成模型、大语言模型和世界模型，目前重点关注扩散模型的高质量生成，以及推理和训练加速。">My research explores generative models, large language models, and world models, with a current focus on high-quality generation with diffusion models and on accelerating their inference and training.</p>
 
     <div class="research-pills" aria-label="Research interests" data-zh-aria-label="研究方向">
-      <span data-zh="三维生成">3D Generation</span>
-      <span data-zh="像素空间生成">Pixel-space Generation</span>
-      <span data-zh="大语言模型驱动的三维场景">LLM-driven 3D Scenes</span>
+      <span data-zh="扩散模型高质量生成">High-Quality Diffusion Generation</span>
+      <span data-zh="推理加速">Inference Acceleration</span>
+      <span data-zh="训练加速">Training Acceleration</span>
     </div>
 
     <div class="hero-actions">
