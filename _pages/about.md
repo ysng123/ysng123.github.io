@@ -13,7 +13,7 @@ redirect_from:
     <p class="eyebrow" data-zh="生成模型 / 视觉智能">GENERATIVE MODELS / VISUAL INTELLIGENCE</p>
     <h1 data-zh="构建理解结构、精准生成的模型。">Building generative models that understand structure and create with precision.</h1>
     <p class="hero-copy" data-zh="我是&lt;strong&gt;童昊阳&lt;/strong&gt;，本科毕业于中国科学院大学人工智能学院。我将于 2026 年 9 月进入中关村学院与中国科学院自动化研究所联合培养博士项目，导师为中国科学院自动化研究所 MAIS 与 NLPR 的赫然教授。">I am <strong>Haoyang Tong</strong>. I recently completed my bachelor's degree at the School of Artificial Intelligence, University of Chinese Academy of Sciences. In September 2026, I will begin the joint PhD program between ZGCA and CASIA, advised by Prof. Ran He in MAIS &amp; NLPR, CASIA.</p>
-    <p class="hero-copy" data-zh="我的研究方向包括生成模型、大语言模型和世界模型，目前重点关注像素空间与三维空间中的可控生成。">My research explores generative models, large language models, and world models, with a current focus on controllable generation across pixels and 3D space.</p>
+    <p class="hero-copy" data-zh="我的研究方向包括生成模型、大语言模型和世界模型，目前重点关注扩散模型的高质量生成，以及推理和训练加速。">My research explores generative models, large language models, and world models, with a current focus on high-quality generation with diffusion models and on accelerating their inference and training.</p>
 
     <div class="research-pills" aria-label="Research interests" data-zh-aria-label="研究方向">
       <span data-zh="三维生成">3D Generation</span>
@@ -36,7 +36,12 @@ redirect_from:
       <article class="news-row">
         <time datetime="2026-12">2026.12</time>
         <span class="news-dot" aria-hidden="true"></span>
-        <p data-zh="2 篇论文获 AAAI 2027 录用（录用率 13.2%）。">2 papers accepted to AAAI 2027 (13.2% acceptance rate).</p>
+        <p data-zh="&lt;strong&gt;RACE&lt;/strong&gt; 获 ICLR 2027 录用。"><strong>RACE</strong> has been accepted to ICLR 2027.</p>
+      </article>
+      <article class="news-row">
+        <time datetime="2026-12">2026.12</time>
+        <span class="news-dot" aria-hidden="true"></span>
+        <p data-zh="2 篇论文获 AAAI 2027 录用（录用率 13.2%）。">2 papers have been accepted to AAAI 2027 (13.2% acceptance rate).</p>
       </article>
       <article class="news-row">
         <time datetime="2026-08">2026.08</time>
@@ -157,6 +162,27 @@ redirect_from:
             <a href="https://arxiv.org/abs/2608.05811" target="_blank" rel="noopener">arXiv ↗</a>
             <a href="https://ysng123.github.io/EG-FM/" target="_blank" rel="noopener" data-zh="项目主页 ↗">Project Page ↗</a>
             <a href="https://github.com/ysng123/EG-FM" target="_blank" rel="noopener" data-zh="代码 ↗">Code ↗</a>
+            <span class="contribution-legend" data-zh="&lt;sup&gt;*&lt;/sup&gt; 同等贡献 · &lt;sup&gt;†&lt;/sup&gt; 通讯作者"><sup>*</sup> Equal contribution · <sup>†</sup> Corresponding author</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="publication-card">
+        <div class="publication-venue">
+          <strong>ICLR</strong><span>2027</span>
+          <a class="venue-rank" href="https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F#page=57" target="_blank" rel="noopener" title="CCF recommended conferences: Category A" data-zh-title="CCF 推荐国际学术会议：A 类">CCF-A</a>
+          <a class="venue-rank" href="https://portal.core.edu.au/conf-ranks/2273/" target="_blank" rel="noopener" title="CORE 2023 conference ranking: A*" data-zh-title="CORE 2023 会议评级：A*">CORE A*</a>
+        </div>
+        <div class="publication-visual publication-visual--race" aria-hidden="true"><span>RACE</span></div>
+        <div class="publication-copy">
+          <p class="publication-label" data-zh="扩散加速">DIFFUSION ACCELERATION</p>
+          <h3><a href="https://arxiv.org/abs/2612.21869" target="_blank" rel="noopener">RACE: Refresh-Anchored Cache for Diffusion Acceleration</a></h3>
+          <p class="publication-authors">Yu He<sup>*</sup>, <strong>Haoyang Tong<sup>*</sup></strong>, Fang Li, Lichen Ma, Luohang Liu, Jingling Fu, Zhen Chen, Jinbao Xue, Ke Zhang, Junshi Huang<sup>†</sup></p>
+          <p class="publication-summary" data-zh="通过状态引导的速度外推与基于缓存刷新点的积分校正，无需额外训练即可加速图像和视频生成。">State-guided velocity extrapolation and refresh-anchored integral correction accelerate image and video generation without additional training.</p>
+          <div class="publication-links">
+            <span class="author-note" data-zh="共同第一作者">Co-first author</span>
+            <a href="https://arxiv.org/abs/2612.21869" target="_blank" rel="noopener">arXiv ↗</a>
+            <a href="https://github.com/ysng123/RACE" target="_blank" rel="noopener" data-zh="代码 ↗">Code ↗</a>
             <span class="contribution-legend" data-zh="&lt;sup&gt;*&lt;/sup&gt; 同等贡献 · &lt;sup&gt;†&lt;/sup&gt; 通讯作者"><sup>*</sup> Equal contribution · <sup>†</sup> Corresponding author</span>
           </div>
         </div>
